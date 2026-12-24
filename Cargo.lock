@@ -51,9 +51,9 @@ dependencies = [
 
 [[package]]
 name = "arm-sysregs"
-version = "0.5.2"
+version = "0.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4ade7ce6337d4740899df84854c60a5c104175f0e35978f131724697d9ba3a6d"
+checksum = "204d04b976280a7ef0c8d76a9fffb90a0900a7fe82fda9b5d668ee4f450369fc"
 dependencies = [
  "arm-sysregs-aarch32",
  "arm-sysregs-common",
@@ -63,9 +63,9 @@ dependencies = [
 
 [[package]]
 name = "arm-sysregs-aarch32"
-version = "0.5.2"
+version = "0.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f574312ff652ad9bccdf3c0885a4fadfbfb2b4ca26aefafa91736a9fc1e1e97c"
+checksum = "336a3549165b15aa6b4fe7a2b3fd4cc34a1f249c0d50512dd71674a78c487ec2"
 dependencies = [
  "arm-sysregs-common",
  "bitflags",
@@ -73,9 +73,9 @@ dependencies = [
 
 [[package]]
 name = "arm-sysregs-common"
-version = "0.5.2"
+version = "0.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "362d54f215a3d7413160b2e36bf7972b7990831bc9ac45b76776866d4d99d9bd"
+checksum = "660b05d2df611f6c9c80962c4647d2781df8a05534e39233fab0a6c8b8f9a575"
 dependencies = [
  "bitflags",
  "num_enum",
@@ -84,9 +84,9 @@ dependencies = [
 
 [[package]]
 name = "arm-sysregs-el0"
-version = "0.5.2"
+version = "0.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1e73ff608bf096287e4c59c13686b47d76177a76315391edd144cebd3a7efd38"
+checksum = "0802b8acda18019f3bc18b5ae984c297ff65e3d1e425021bba7a385b6a0aec19"
 dependencies = [
  "arm-sysregs-aarch32",
  "arm-sysregs-common",
@@ -95,9 +95,9 @@ dependencies = [
 
 [[package]]
 name = "arm-sysregs-el1"
-version = "0.5.2"
+version = "0.6.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "140996601708ec9c1841c526a4de934394bb489c3345913cdee90f4ab0212bf6"
+checksum = "d0135aab3bc6a8f9514b5a2c43fdb326886a71a36b233d4ece25cc476010abcc"
 dependencies = [
  "arm-sysregs-common",
  "arm-sysregs-el0",
